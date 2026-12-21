@@ -35,7 +35,7 @@ const Home: NextPage = () => {
         <title>Modern Day Disaster</title>
         <meta name="description" content="Modern Day Disaster — band from Ohio" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <link rel="icon" href="/favicon.ico" />
+        <link rel="icon" type="image/png" sizes="600x600" href="/logo.png" />
       </Head>
 
       <main className="min-h-screen flex flex-col items-center justify-center px-6 py-16">
