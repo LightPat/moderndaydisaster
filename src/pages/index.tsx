@@ -38,8 +38,8 @@ const Home: NextPage = () => {
         <link rel="icon" href="/favicon.ico" />
       </Head>
 
-      <main className="min-h-screen flex flex-col items-center px-6 py-12">
-        <div className="max-w-lg w-full text-center">
+      <main className="min-h-screen flex flex-col items-center justify-center px-6 py-16">
+        <div className="max-w-md w-full text-center">
           <img
             src="/51818DB4-CE4C-49BF-B3A6-5D612932A937.png"
             alt="Modern Day Disaster logo"
@@ -47,34 +47,23 @@ const Home: NextPage = () => {
           />
 
           <h1 className="sr-only">Modern Day Disaster</h1>
-          <p className="text-zinc-400 mb-10 text-lg">Ohio</p>
+          <p className="text-zinc-400 mb-12 text-lg">Ohio</p>
 
-          <div className="mb-12">
-            <img
-              src="/Untitled%20Project%20-%20artboard-1.jpeg"
-              alt="Sexy Dirty Deed single artwork"
-              className="w-full rounded-lg mb-4 shadow-lg"
-            />
-            <p className="text-sm text-zinc-400">
-              New single <span className="text-white font-medium">Sexy Dirty Deed</span> out now
-            </p>
-          </div>
-
-          <div className="space-y-3">
+          <div className="space-y-4">
             {links.map((link) => (
               <a
                 key={link.name}
                 href={link.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="block w-full py-3 px-6 rounded-lg bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 transition-colors"
+                className="block w-full py-3 px-6 rounded-lg bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 transition-colors text-lg"
               >
                 {link.name}
               </a>
             ))}
           </div>
 
-          <p className="mt-12 text-sm text-zinc-500">More coming soon.</p>
+          <p className="mt-16 text-sm text-zinc-500">More coming soon.</p>
         </div>
       </main>
     </>
