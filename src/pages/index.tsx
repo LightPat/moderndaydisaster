@@ -3,6 +3,10 @@ import Head from 'next/head';
 
 const links = [
   {
+    name: 'Booking',
+    url: 'mailto:booking@moderndaydisaster.com',
+  },
+  {
     name: 'YouTube',
     url: 'https://youtube.com/@moderndaydisaster',
   },
@@ -54,8 +58,8 @@ const Home: NextPage = () => {
               <a
                 key={link.name}
                 href={link.url}
-                target="_blank"
-                rel="noopener noreferrer"
+                target={link.url.startsWith('mailto:') ? undefined : '_blank'}
+                rel={link.url.startsWith('mailto:') ? undefined : 'noopener noreferrer'}
                 className="block w-full py-3 px-6 rounded-lg bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 transition-colors text-lg"
               >
                 {link.name}
