@@ -41,7 +41,7 @@ const Home: NextPage = () => {
       <main className="min-h-screen flex flex-col items-center justify-center px-6 py-16">
         <div className="max-w-md w-full text-center">
           <img
-            src="/51818DB4-CE4C-49BF-B3A6-5D612932A937.png"
+            src="/logo.png"
             alt="Modern Day Disaster logo"
             className="w-full max-w-xs mx-auto mb-8"
           />
